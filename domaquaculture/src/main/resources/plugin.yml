@@ -1,0 +1,15 @@
+name: DomAquaculture
+version: '0.1.0'
+main: net.domcraft.aquaculture.DomAquaculturePlugin
+api-version: '1.21'
+depend: [FishingSystem, CookingPlugin]
+softdepend: [MySQLPlayerBridge]
+commands:
+  aquaculture:
+    description: 養殖水槽の管理
+    usage: /aquaculture give <player> | status
+permissions:
+  domaquaculture.use:
+    default: true
+  domaquaculture.admin:
+    default: op

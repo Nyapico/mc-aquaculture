@@ -1,0 +1,20 @@
+# existing proposal alternative; no new fee/species/recipe.
+# Set exact approved building world names before enabling player placement.
+allowed-worlds: [Main]
+allowed-world-uuids: [00000000-0000-0000-0000-000000000001]
+# Existing Cooking ingredient IDs only; fish IDs not listed here are rejected.
+# No item/species is added to Cooking or FishingSystem by these aliases.
+cooking-ingredients:
+  tuna: tuna
+  tai: tai
+  saba: saba
+  ebi: ebi
+  salmon: salmon
+  ika: ika
+  tako: tako
+  aji: aji
+  hirame: hirame
+  buri: buri
+  suzuki: suzuki
+  kanpachi: kanpachi
+  iseebi: iseebi
